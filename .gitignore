@@ -1,0 +1,5 @@
+.venv/
+build/
+dist/
+build_log.txt
+SneezeDetector_Windows.zip
