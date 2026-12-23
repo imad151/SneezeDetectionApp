@@ -1,4 +1,15 @@
-# Sneeze Detector - Build Instructions
+# Sneeze detector
+
+A desktop app that listens to the microphone and detects sneezes. Audio is sampled at 16 kHz, turned into log-mel features and classified by a small convolutional network in PyTorch (`sneeze_net.py`, weights in `best_model.pth`).
+
+```bash
+pip install -r requirements.txt
+python main.py
+```
+
+The packaged Windows and macOS builds have not been tested.
+
+## Build instructions
 
 This guide will help you build standalone executables for Windows and macOS.
 
